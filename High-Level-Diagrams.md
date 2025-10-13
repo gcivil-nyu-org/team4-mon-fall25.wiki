@@ -41,7 +41,8 @@
 
   * Movie Engine **supplies the next batch of 10 cards**.
   * App **prompts the User to continue voting**, and the cycle repeats.
-[![Group watcher epic — preview](https://github.com/user-attachments/assets/3c4bde2f-6e24-4fbb-82c0-24b573d5a890)](https://www.mermaidchart.com/app/projects/f3d492e7-04dc-4ee0-92f6-93169d2c3040/diagrams/3f46c1e3-6b13-4b21-9bca-f16c0309fdfb/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiM2Y0NmMxZTMtNmIxMy00YjIxLTliY2EtZjE2YzAzMDlmZGZiIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc1OTc4OTM1NX0.WCblb4hlo_DH8_0yodW_h_YEgduC83lIFEefWDIzmBY)
+
+[![Group watcher epic — preview](https://github.com/user-attachments/assets/dc29c2f1-3d4d-4931-8c53-df718e363458)](https://www.mermaidchart.com/app/projects/f3d492e7-04dc-4ee0-92f6-93169d2c3040/diagrams/3f46c1e3-6b13-4b21-9bca-f16c0309fdfb/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiM2Y0NmMxZTMtNmIxMy00YjIxLTliY2EtZjE2YzAzMDlmZGZiIiwiYWNjZXNzIjoiRWRpdCIsImlhdCI6MTc2MDM3ODA5Mn0.Ljz0Op-mAGR82L05bougUSIMk-GY9vXtf-03LW_Qgt4)
 # CineMatch — Community Matching Flow (Solo Mode)
 
 ## Who’s Who
@@ -86,5 +87,6 @@
 * **Else (No Strong Match)**
 
   * App → Solo User: Keep recommending movies.
-[![Solo community watching — preview](https://github.com/user-attachments/assets/ec3f264f-3c1a-4b13-a0fe-372683e56799)](https://www.mermaidchart.com/app/projects/f3d492e7-04dc-4ee0-92f6-93169d2c3040/diagrams/c77c1a03-0205-40bc-aaf0-aa74328a8f1b/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiYzc3YzFhMDMtMDIwNS00MGJjLWFhZjAtYWE3NDMyOGE4ZjFiIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc1OTc4OTU5M30.eJItC-SpWOpQeedXjjL2ecJIrrNq4EG5AISmo3O8W2s)
+[![Solo community watching — preview](https://github.com/user-attachments/assets/e3569fe2-785d-4d1e-8b64-159046abfb3b)](https://www.mermaidchart.com/app/projects/f3d492e7-04dc-4ee0-92f6-93169d2c3040/diagrams/c77c1a03-0205-40bc-aaf0-aa74328a8f1b/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiYzc3YzFhMDMtMDIwNS00MGJjLWFhZjAtYWE3NDMyOGE4ZjFiIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc2MDM3ODIxNn0.u3dlL6m2tT-h1rL36rUMoPdbDDnaCiijhqO1apd4yUI)
+
 
